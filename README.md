@@ -1,5 +1,7 @@
 # Neural Network Models for Group Testing Data
 
+[![Award](https://img.shields.io/badge/ENAR%202026-Distinguished%20Student%20Paper%20Award-gold.svg)](https://www.enar.org/enar-distinguished-student-paper-awards)
+
 **[Yu Huang](mailto:yhuang3@clemson.edu)**<sup>1</sup>, **[Muhammad Yaseen](mailto:myaseen@clemson.edu)**<sup>1</sup>, **[Joshua M. Tebbs](mailto:tebbs@stat.sc.edu)**<sup>2</sup>, **[Christopher R. Bilder](mailto:chris@chrisbilder.com)**<sup>3</sup>, and **[Christopher S. McMahan](mailto:mcmaha2@clemson.edu)**<sup>1</sup>
 
 <sup>1</sup> School of Mathematical & Statistical Sciences, Clemson University, Clemson, SC 29634, USA<br>
