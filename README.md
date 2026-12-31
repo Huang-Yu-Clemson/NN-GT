@@ -1,6 +1,6 @@
 # Neural Network Models for Group Testing Data
 
-**Yu Huang**<sup>1</sup>, **Muhammad Yaseen**<sup>1</sup>, **Joshua M. Tebbs**<sup>2</sup>, **[Christopher R. Bilder](mailto:chris@chrisbilder.com)**<sup>3</sup>, and **Christopher S. McMahan**<sup>1</sup>
+**[Yu Huang](mailto:yhuang3@clemson.edu)**<sup>1</sup>, **[Muhammad Yaseen](mailto:myaseen@clemson.edu)**<sup>1</sup>, **[Joshua M. Tebbs](mailto:tebbs@stat.sc.edu)**<sup>2</sup>, **[Christopher R. Bilder](mailto:chris@chrisbilder.com)**<sup>3</sup>, and **[Christopher S. McMahan](mailto:mcmaha2@clemson.edu)**<sup>1</sup>
 
 <sup>1</sup> School of Mathematical & Statistical Sciences, Clemson University, Clemson, SC 29634, USA<br>
 <sup>2</sup> Department of Statistics, University of South Carolina, Columbia, SC 29208, USA<br>
