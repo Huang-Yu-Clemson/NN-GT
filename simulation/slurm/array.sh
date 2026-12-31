@@ -6,6 +6,16 @@
 #SBATCH --time=72:00:00
 #SBATCH --output=slurm-%A_%a.out
 
+# =============================================================================
+# Neural Network Models for Group Testing Data
+# File: array.sh
+# Last updated: December 31, 2026
+#
+# Description:
+#   Runs data generation, one original fit, or a range of NN bootstrap
+#   replicates for the dataset given by SLURM_ARRAY_TASK_ID.
+# =============================================================================
+
 # Submit from the repository root. Supply site-specific account, partition,
 # time and memory options to sbatch. Load R and a C++ compiler before submission.
 set -euo pipefail

@@ -1,9 +1,11 @@
 # Running on Slurm
 
+Last updated: December 31, 2026
+
 Submit from the repository root on a shared filesystem. The array index
 is the dataset ID. Each task runs one R process. Load the compiler and R
 modules available on your cluster and install the packages in the
-[README](../README.md) in that R environment. The original Palmetto setup used
+[README](../README.md) in that R environment. The example uses GCC and R on Palmetto.
 
 ```sh
 module load gcc/12.3.0
@@ -12,7 +14,7 @@ export NNGT_OUTPUT_DIR="$PWD/results"
 Rscript --vanilla simulation/run.R check all
 ```
 
-Use the same profile, R version and output directory for each stage.
+Use the same source files, settings, R version, and output directory for each stage.
 Pass any locally required account or partition options directly to `sbatch`.
 The script contains no account, username, fixed node list or private path.
 
@@ -22,8 +24,9 @@ The script contains no account, username, fixed node list or private path.
 sbatch --array=1 simulation/slurm/array.sh data M1
 ```
 
-After it completes, inspect the Slurm log and the generated dataset.
-Fitting also creates any missing inputs automatically.
+After it completes, inspect the Slurm log and
+`$NNGT_OUTPUT_DIR/manuscript/M1/dataset_00001/dataset.rds`.
+Fitting and bootstrap jobs also generate missing datasets automatically.
 
 ## Original fits
 
